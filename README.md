@@ -96,7 +96,7 @@ Open-source Rust web framework inspired by Express and modern full-stack develop
 
 ## 📊 GitHub Stats
 
-> Replace `YOUR_GITHUB_USERNAME` with your actual GitHub username.
+
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=i228808&show_icons=true&hide_border=true" height="165" alt="GitHub statistics" />
